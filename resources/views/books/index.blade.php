@@ -54,6 +54,7 @@
                                     @method('DELETE')
                                     <button onclick="return confirm('Yakin hapus?')" class="btn btn-danger btn-sm">Hapus</button>
                                 </form>
+                                <a href="{{ route('books.show', $buku->id) }}" class="btn btn-info">Detail</a>
                             </td>
                         </tr>
                         @endforeach
